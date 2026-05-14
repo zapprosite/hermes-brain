@@ -1,0 +1,20 @@
+services:
+  - name: llama-qwen36
+    host: pc1
+    bind: 127.0.0.1
+    port: 8001
+  - name: litellm-local
+    host: pc1
+    bind: 127.0.0.1
+    port: 4018
+  - name: ai-cockpit
+    host: pc2
+    bind: 127.0.0.1
+    port: 4140
+  - name: pc1-litellm-tunnel
+    host: pc2
+    bind: 127.0.0.1
+    port: 4018
+  - name: claude-code-router
+    host: pc2
+    risk: unauthenticated_bind

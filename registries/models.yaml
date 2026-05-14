@@ -1,0 +1,7 @@
+models:
+  - alias: hermes-code
+    family: qwen3.6-27b-code
+    role: canonical_local
+  - alias: qwen3.6-27b-code
+    family: qwen
+    role: base_identifier

@@ -1,0 +1,11 @@
+skills:
+  - name: read-context
+    status: placeholder
+  - name: pre-change
+    status: placeholder
+  - name: smoke-test
+    status: placeholder
+  - name: rollback
+    status: placeholder
+  - name: audit-write
+    status: placeholder

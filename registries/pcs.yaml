@@ -1,0 +1,7 @@
+pcs:
+  - name: pc1
+    role: server
+    runtime_root: /srv
+  - name: pc2
+    role: workstation
+    runtime_root: remote

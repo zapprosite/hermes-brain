@@ -1,0 +1,10 @@
+repos:
+  - name: PC1-AI-VISION
+    host: github
+    ref: zapprosite/PC1-AI-VISION
+  - name: PC2-AI-VISION
+    host: github
+    ref: zapprosite/PC2-AI-VISION
+  - name: hermes-brain
+    host: local_only
+    ref: pending

@@ -1,0 +1,9 @@
+apps:
+  - name: homelab-context
+    role: context_engine
+  - name: nexus
+    role: runner_candidate
+  - name: ai-cockpit
+    role: cockpit
+  - name: opencode-desktop
+    role: desktop_executor

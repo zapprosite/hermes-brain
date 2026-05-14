@@ -1,0 +1,9 @@
+risks:
+  - name: claude-code-router-unauthenticated
+    severity: high
+  - name: secrets-in-git
+    severity: critical
+  - name: snapshot-not-backup
+    severity: medium
+  - name: duplicated-context
+    severity: medium
