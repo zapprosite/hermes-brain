@@ -40,6 +40,7 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - antes de `mcp-core`, este repo pesquisa candidatos, registra ADR e define contrato minimo
 - `homelab-context-mcp` v1 sera read-only
 - gateway/runtime MCP entram apenas depois da validacao do MCP minimo
+- skills e hooks serao compartilhados por todos os consumidores
 
 ## Secrets Vault And Dokploy
 
@@ -65,3 +66,9 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - nenhuma implementacao de `mcp-core` deve ocorrer sem ADR aprovada
 - a base inicial provavel e o MCP Python SDK oficial
 - o local canonico previsto para implementacao futura continua sendo `/srv/apps/homelab-context/mcp`
+
+## Global Catalog
+
+- proximo bloco: catalogo global de MCP servers, skills e hooks
+- consumidores diferentes usam os mesmos contratos centrais
+- ToolHive continua futuro, nunca ponto de partida

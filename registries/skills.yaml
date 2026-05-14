@@ -1,11 +1,99 @@
 skills:
   - name: read-context
-    status: placeholder
-  - name: pre-change
-    status: placeholder
-  - name: smoke-test
-    status: placeholder
-  - name: rollback
-    status: placeholder
-  - name: audit-write
-    status: placeholder
+    status: planned
+    risk: low
+    owner_core: hermes-brain
+    allowed_inputs: phase1_refs, canonical_sources, repo_context
+    forbidden_actions: secrets_read, write_ops, prod_changes
+    output_contract: concise_context_brief_with_citations
+  - name: request-phase2
+    status: planned
+    risk: low
+    owner_core: hermes-brain
+    allowed_inputs: phase1_findings, ambiguity_flags, risk_signals
+    forbidden_actions: direct_phase2_assumption, prod_changes, secrets_read
+    output_contract: explicit_phase2_request_with_justification
+  - name: safe-env-audit
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: sanitized_env_keys, repo_docs, audit_scope
+    forbidden_actions: secret_value_read, write_ops, service_restart
+    output_contract: env_audit_report_without_values
+  - name: safe-tunnel-inventory
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: sanitized_tunnel_inventory, docs, state_repos
+    forbidden_actions: tunnel_change, secret_read, prod_changes
+    output_contract: tunnel_inventory_summary_and_risks
+  - name: pre-change-check
+    status: planned
+    risk: low
+    owner_core: hermes-brain
+    allowed_inputs: task_scope, target_paths, relevant_runbooks
+    forbidden_actions: blind_edit, prod_changes, secret_read
+    output_contract: go_no_go_checklist
+  - name: snapshot-backup-smoke
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: audit_refs, snapshot_notes, backup_notes, smoke_targets
+    forbidden_actions: backup_deletion, restore_execution, prod_changes
+    output_contract: snapshot_backup_smoke_plan
+  - name: write-audit
+    status: planned
+    risk: low
+    owner_core: hermes-brain
+    allowed_inputs: change_summary, evidence_refs, validation_results
+    forbidden_actions: evidence_fabrication, secret_write, prod_changes
+    output_contract: append_only_audit_entry
+  - name: generate-pipeline-json
+    status: planned
+    risk: low
+    owner_core: hermes-brain
+    allowed_inputs: task_spec, contracts, allowed_tools
+    forbidden_actions: runtime_execution, secret_injection, prod_changes
+    output_contract: pipeline_json_draft
+  - name: rag-ingest-plan
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: corpus_manifest, chunk_policy, citation_rules
+    forbidden_actions: direct_ingest, secret_read, destructive_reindex
+    output_contract: rag_ingest_plan_with_gates
+  - name: rag-eval-plan
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: eval_targets, citation_expectations, test_queries
+    forbidden_actions: score_fabrication, prod_changes, secret_read
+    output_contract: rag_eval_matrix
+  - name: mcp-contract-review
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: mcp_contracts, security_policy, runbooks
+    forbidden_actions: runtime_install, write_enablement, secret_read
+    output_contract: mcp_contract_review_findings
+  - name: dokploy-compose-review
+    status: planned
+    risk: high
+    owner_core: hermes-brain
+    allowed_inputs: sanitized_compose_files, deploy_docs, policies
+    forbidden_actions: dokploy_deploy, secret_read, service_restart
+    output_contract: deploy_review_with_blockers
+  - name: delegate-codex
+    status: planned
+    risk: medium
+    owner_core: hermes-brain
+    allowed_inputs: bounded_task, target_paths, acceptance_criteria
+    forbidden_actions: unbounded_autonomy, secret_read, prod_changes
+    output_contract: delegation_packet_for_codex
+  - name: delegate-hermes-agent
+    status: planned
+    risk: high
+    owner_core: hermes-brain
+    allowed_inputs: bounded_task, runtime_contract, safety_gates
+    forbidden_actions: yolo_approval, secret_read, prod_changes
+    output_contract: delegation_packet_for_hermes_agent

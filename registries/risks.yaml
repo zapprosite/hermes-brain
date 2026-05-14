@@ -19,6 +19,10 @@ risks:
     severity: high
   - name: gateway-before-readonly-validation
     severity: high
+  - name: per-consumer-catalog-drift
+    severity: high
+  - name: hooks-without-human-gates
+    severity: high
   - name: secrets-in-git
     severity: critical
   - name: snapshot-not-backup

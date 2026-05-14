@@ -14,5 +14,7 @@
 12. pesquisar candidatos de MCP server/gateway antes de qualquer `mcp-core`
 13. registrar ADR da estrategia canonica de MCP
 14. definir contrato minimo de `homelab-context-mcp` v1 read-only
-15. so depois implementar MCP read-only em `homelab-context`
-16. gateway/runtime MCP so depois do MCP minimo validado
+15. definir catalogo global de MCP servers, skills e hooks
+16. compartilhar skills e hooks entre todos os consumidores
+17. so depois implementar MCP read-only em `homelab-context`
+18. gateway/runtime MCP so depois do MCP minimo validado
