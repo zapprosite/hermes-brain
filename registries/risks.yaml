@@ -19,6 +19,12 @@ risks:
     severity: high
   - name: gateway-before-readonly-validation
     severity: high
+  - name: external-mcp-installed-without-sandbox
+    severity: critical
+  - name: remote-tool-injection-via-fetch-browser
+    severity: high
+  - name: overprivileged-external-mcp
+    severity: high
   - name: secrets-in-git
     severity: critical
   - name: snapshot-not-backup

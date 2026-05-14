@@ -14,5 +14,8 @@
 12. pesquisar candidatos de MCP server/gateway antes de qualquer `mcp-core`
 13. registrar ADR da estrategia canonica de MCP
 14. definir contrato minimo de `homelab-context-mcp` v1 read-only
-15. so depois implementar MCP read-only em `homelab-context`
-16. gateway/runtime MCP so depois do MCP minimo validado
+15. curar external MCP shortlist 2026 com sandbox e allowlist
+16. preparar PR futuro de spike Python SDK vs FastMCP
+17. preparar PR futuro de ToolHive evaluation
+18. so depois implementar MCP read-only em `homelab-context`
+19. gateway/runtime MCP so depois do MCP minimo validado

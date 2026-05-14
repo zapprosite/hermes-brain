@@ -1,0 +1,44 @@
+mcp_servers:
+  - name: homelab-context-mcp
+    tier: 1
+    status: planned
+    owner: homelab-context
+    purpose: serve phase1/phase2, canonical sources, registries, runbooks
+    transport_initial: stdio
+    future_transport: streamable_http_127001
+    risk: low_readonly
+    allowed: resources_prompts_readonly_tools
+    forbidden:
+      - shell
+      - write_file
+      - git_write
+      - restart_service
+      - terraform_apply
+      - cloudflare_tunnel
+      - read_secret
+      - read_env
+  - name: rag-core-mcp
+    tier: 1
+    status: planned_after_rag_core
+    purpose: query catalog, chunks, citations, evals
+    risk: medium
+  - name: vault-core-mcp
+    tier: 1
+    status: planned
+    purpose: read curated markdown vault and schemas
+    risk: low_medium
+  - name: skills-registry-mcp
+    tier: 1
+    status: planned
+    purpose: list available skills and contracts
+    risk: low
+  - name: safe-ops-mcp
+    tier: 1
+    status: future
+    purpose: read-only service status, smoke, audits
+    risk: high_if_write
+  - name: external-shortlist-2026
+    tier: research
+    status: documented
+    purpose: track curated external MCP candidates and safe adoption policy
+    registry_ref: registries/external-mcp-servers.yaml
