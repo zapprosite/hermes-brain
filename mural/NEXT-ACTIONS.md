@@ -15,7 +15,10 @@
 13. registrar ADR da estrategia canonica de MCP
 14. definir contrato minimo de `homelab-context-mcp` v1 read-only
 15. curar external MCP shortlist 2026 com sandbox e allowlist
-16. preparar PR futuro de spike Python SDK vs FastMCP
-17. preparar PR futuro de ToolHive evaluation
-18. so depois implementar MCP read-only em `homelab-context`
-19. gateway/runtime MCP so depois do MCP minimo validado
+16. fechar PR #8 stale/regressivo e recriar catalogo global em branch v2
+17. registrar o spike local `homelab-context-mcp` dry-run
+18. decidir versionamento de `homelab-context` antes de SDK real
+19. preparar PR futuro de spike Python SDK vs FastMCP
+20. preparar PR futuro de ToolHive evaluation
+21. so depois implementar MCP read-only em `homelab-context`
+22. gateway/runtime MCP so depois do MCP minimo validado

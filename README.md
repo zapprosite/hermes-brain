@@ -41,6 +41,9 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - `homelab-context-mcp` v1 sera read-only
 - gateway/runtime MCP entram apenas depois da validacao do MCP minimo
 - shortlist externa MCP 2026 entra como curadoria, nunca como permissao de instalar direto
+- PR #8 foi fechado por estar stale e regressivo
+- o catalogo global sera recriado em branch v2 sobre `main`
+- o spike local `homelab-context-mcp` existe em dry-run
 
 ## Secrets Vault And Dokploy
 
@@ -69,3 +72,4 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - nao somos conservadores por principio: adotaremos externos bons, mas com sandbox e allowlist
 - PR futuro: spike `homelab-context-mcp` Python SDK vs FastMCP
 - PR futuro: ToolHive evaluation
+- proximo passo antes de SDK real: decidir versionamento de `homelab-context`

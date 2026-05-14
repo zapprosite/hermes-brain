@@ -1,3 +1,61 @@
 hooks:
-  - name: hook-policy-checker
-    status: placeholder
+  - name: pre-secret-read
+    trigger: before_any_secret_access_attempt
+    risk: critical
+    blocks_by_default: true
+    human_gate_required: true
+    audit_required: true
+  - name: pre-service-restart
+    trigger: before_restart_service
+    risk: high
+    blocks_by_default: true
+    human_gate_required: true
+    audit_required: true
+  - name: pre-tunnel-open
+    trigger: before_opening_or_modifying_tunnel
+    risk: high
+    blocks_by_default: true
+    human_gate_required: true
+    audit_required: true
+  - name: pre-git-push
+    trigger: before_git_push
+    risk: medium
+    blocks_by_default: false
+    human_gate_required: false
+    audit_required: true
+  - name: pre-dokploy-deploy
+    trigger: before_dokploy_deploy
+    risk: high
+    blocks_by_default: true
+    human_gate_required: true
+    audit_required: true
+  - name: pre-rag-ingest
+    trigger: before_rag_ingest_or_reindex
+    risk: medium
+    blocks_by_default: false
+    human_gate_required: false
+    audit_required: true
+  - name: post-smoke
+    trigger: after_smoke_execution
+    risk: low
+    blocks_by_default: false
+    human_gate_required: false
+    audit_required: true
+  - name: post-audit
+    trigger: after_change_audit_written
+    risk: low
+    blocks_by_default: false
+    human_gate_required: false
+    audit_required: false
+  - name: memory-sync
+    trigger: after_approved_context_update
+    risk: medium
+    blocks_by_default: false
+    human_gate_required: false
+    audit_required: true
+  - name: rag-index-version-check
+    trigger: before_using_rag_index_for_answers
+    risk: medium
+    blocks_by_default: false
+    human_gate_required: false
+    audit_required: true
