@@ -72,6 +72,6 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - a base inicial provavel e o MCP Python SDK oficial
 - o local canonico previsto para implementacao futura continua sendo `/srv/apps/homelab-context/mcp`
 - nao somos conservadores por principio: adotaremos externos bons, mas com sandbox e allowlist
-- proxima fase: spike MCP `stdio` real controlado via Python SDK vs FastMCP
+- proxima fase: spike MCP `stdio` real controlado via Python SDK vs FastMCP, tracked na issue `#2` de `zapprosite/homelab-context`
 - PR futuro: ToolHive evaluation
 - `homelab-context` ja esta versionado e reconciliado; o proximo passo e o spike real controlado
