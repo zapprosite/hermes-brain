@@ -36,3 +36,11 @@ old-hd/
 models/
 huggingface/
 !templates/hermes-agent-zappro-profile/.env.example
+!runbooks/pc1-secrets-vault.md
+!sources/pc1-secrets-layout.md
+!templates/secrets/
+!templates/secrets/master.env.example.template
+!templates/secrets/master.env.schema.template.md
+!templates/secrets/sops-age-policy.md
+!scripts/safe-env-key-audit.sh
+!decisions/ADR-0007-pc1-secrets-vault.md
