@@ -15,6 +15,10 @@ risks:
     severity: high
   - name: mcp-write-shell-too-early
     severity: high
+  - name: mcp-core-without-adr
+    severity: high
+  - name: gateway-before-readonly-validation
+    severity: high
   - name: secrets-in-git
     severity: critical
   - name: snapshot-not-backup

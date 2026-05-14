@@ -15,8 +15,11 @@
 13. instalar Hermes Agent so depois de audit
 14. configurar custom endpoint
 15. smoke local
-16. implementar MCP read-only dentro de `homelab-context`
-17. integrar Qdrant e Mem0 como recall
-18. `pipeline.json` generator
-19. Nexus runner, PREVC e judge
-20. GymDose V1 como app teste
+16. pesquisar candidatos de MCP server/gateway e registrar ADR canonica
+17. definir contrato minimo de `homelab-context-mcp` v1 read-only
+18. implementar MCP read-only dentro de `homelab-context` so depois da ADR
+19. integrar Qdrant e Mem0 como recall
+20. `pipeline.json` generator
+21. Nexus runner, PREVC e judge
+22. gateway/runtime MCP apenas depois de MCP minimo validado
+23. GymDose V1 como app teste
