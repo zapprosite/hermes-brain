@@ -51,6 +51,9 @@ jobs:
           forbidden='(^|/)(master\.env|auth\.json|credentials\.json|\.credentials\.json|\.env|\.env\..+|[^/]+\.env|secret-quarantine|secrets-config|node_modules|\.venv|venv|__pycache__|cache|huggingface|models|raw|old-hd)(/|$)|\.(gguf|safetensors|pt|onnx|sqlite|sqlite3|db|log)$'
           while IFS= read -r path; do
             [[ -z "$path" ]] && continue
+            if [[ "$path" == *.example ]] || [[ "$path" == ".env.example" ]] || [[ "$path" == */.env.example ]]; then
+              continue
+            fi
             if [[ "$path" =~ $forbidden ]]; then
               echo "forbidden tracked path: $path"
               exit 1

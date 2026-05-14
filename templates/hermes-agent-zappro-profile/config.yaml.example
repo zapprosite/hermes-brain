@@ -1,0 +1,21 @@
+model:
+  provider: custom
+  default: hermes-code
+
+custom_endpoint:
+  base_url: http://127.0.0.1:4018/v1
+  model: hermes-code
+  api_key_env: HERMES_LITELLM_API_KEY
+
+approvals:
+  mode: manual
+
+memory:
+  enabled: true
+  note: "MEMORY.md/USER.md devem conter apenas fatos curtos, nao PRD inteiro."
+
+mcp_servers:
+  homelab_context:
+    enabled: false
+    note: "Ativar somente depois que /srv/apps/homelab-context/mcp existir e for auditado."
+    mode: read-only

@@ -35,3 +35,4 @@ secrets-config/
 old-hd/
 models/
 huggingface/
+!templates/hermes-agent-zappro-profile/.env.example

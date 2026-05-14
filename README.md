@@ -37,3 +37,11 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - Qdrant e Mem0 entram depois como recall semantico, nunca como fonte primaria
 - MCP real entra depois via `homelab-context` read-only
 - este repo nao deve reescrever PRD nem arquitetura do `homelab-context`
+
+## Nous Hermes Agent
+
+- Nous Hermes Agent sera o runtime consumidor futuro
+- `hermes-brain` nao implementa agente
+- `homelab-context` continua canonico
+- Hermes Agent usara LiteLLM com `hermes-code`
+- a adaptacao sera por `SOUL.md`, `AGENTS.md`, `MEMORY.md`, config e MCP read-only, nao por fork ou hack do harness inicialmente

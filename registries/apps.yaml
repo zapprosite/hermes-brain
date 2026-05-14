@@ -1,6 +1,8 @@
 apps:
   - name: homelab-context
     role: context_engine
+  - name: nous-hermes-agent
+    role: runtime_consumer_planned
   - name: nexus
     role: runner_candidate
   - name: ai-cockpit

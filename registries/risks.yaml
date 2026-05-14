@@ -1,9 +1,17 @@
 risks:
   - name: claude-code-router-unauthenticated
     severity: high
+  - name: hermes-agent-yolo-approvals
+    severity: high
+  - name: gateway-exposed
+    severity: high
+  - name: mcp-write-shell-too-early
+    severity: high
   - name: secrets-in-git
     severity: critical
   - name: snapshot-not-backup
     severity: medium
   - name: duplicated-context
+    severity: medium
+  - name: memory-becoming-prd-dump
     severity: medium
