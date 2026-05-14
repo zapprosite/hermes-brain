@@ -1,0 +1,29 @@
+mcp_gateways:
+  - name: toolhive
+    category: gateway_runtime_registry
+    priority: high
+    adoption_status: future_after_minimal_mcp
+    value:
+      - isolated containers
+      - per-request policy
+      - registry
+      - observability
+      - local Docker/Podman
+      - Kubernetes future
+    install_now: false
+  - name: mcp-proxy
+    category: proxy
+    priority: research
+    adoption_status: research_needed
+  - name: mcp-guardian
+    category: security_proxy
+    priority: research
+    adoption_status: research_needed
+  - name: mxcp
+    category: enterprise_mcp_framework
+    priority: research
+    adoption_status: research_needed
+  - name: mcp-plexus
+    category: multi_tenant_framework
+    priority: research
+    adoption_status: research_needed

@@ -1,0 +1,20 @@
+mcp_security_tools:
+  - name: mcp-sec-audit
+    category: audit
+    priority: high
+    adoption_status: research_needed
+    reason: detect overprivileged tools and risky capabilities
+  - name: mcphunt
+    category: trace_evaluation
+    priority: high
+    adoption_status: concept_to_adapt
+    reason: cross-boundary credential propagation testing
+  - name: mcp-pitfall-lab
+    category: security_benchmark
+    priority: high
+    adoption_status: concept_to_adapt
+    reason: tool poisoning and puppet server testing
+  - name: mcpwatch
+    category: scanner
+    priority: research
+    adoption_status: research_needed

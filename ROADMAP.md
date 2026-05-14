@@ -17,9 +17,12 @@
 15. smoke local
 16. pesquisar candidatos de MCP server/gateway e registrar ADR canonica
 17. definir contrato minimo de `homelab-context-mcp` v1 read-only
-18. implementar MCP read-only dentro de `homelab-context` so depois da ADR
-19. integrar Qdrant e Mem0 como recall
-20. `pipeline.json` generator
-21. Nexus runner, PREVC e judge
-22. gateway/runtime MCP apenas depois de MCP minimo validado
-23. GymDose V1 como app teste
+18. curar shortlist externa MCP 2026 com politica de adocao segura
+19. rodar spike futuro `homelab-context-mcp` Python SDK vs FastMCP
+20. avaliar ToolHive para gateway/runtime apenas depois do MCP minimo
+21. implementar MCP read-only dentro de `homelab-context` so depois da ADR
+22. integrar Qdrant e Mem0 como recall
+23. `pipeline.json` generator
+24. Nexus runner, PREVC e judge
+25. gateway/runtime MCP apenas depois de MCP minimo validado
+26. GymDose V1 como app teste

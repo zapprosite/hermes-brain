@@ -1,0 +1,57 @@
+external_mcp_servers:
+  - name: filesystem-mcp
+    category: reference_server
+    priority: medium
+    adoption_status: rejected_now
+    reason: broad filesystem access too risky
+    future_condition: path allowlist, read-only, sandbox
+  - name: git-mcp
+    category: reference_server
+    priority: medium
+    adoption_status: future_readonly
+    reason: useful for repo status/log/diff
+    forbidden_now:
+      - write
+      - commit
+      - push
+  - name: memory-mcp
+    category: reference_server
+    priority: low_medium
+    adoption_status: study_only
+    reason: does not replace hermes-brain or vault-core
+  - name: fetch-mcp
+    category: reference_server
+    priority: medium
+    adoption_status: future_sandbox
+    reason: useful for web/docs retrieval but remote injection risk
+  - name: postgres-mcp
+    category: data_server
+    priority: medium_high
+    adoption_status: future_readonly_views
+    reason: useful for RAG catalog/schema inspection
+    required:
+      - readonly role
+      - views
+      - RLS
+      - timeout
+      - query budget
+  - name: redis-mcp
+    category: data_server
+    priority: low_medium
+    adoption_status: future_observability_only
+    reason: useful for cache/queue status, risky for mutation
+  - name: qdrant-mcp
+    category: vector_search
+    priority: medium
+    adoption_status: custom_adapter_preferred
+    reason: semantic search must respect metadata/tenant filters
+  - name: github-mcp
+    category: devops
+    priority: medium
+    adoption_status: future_readonly_or_pr_only
+    reason: we already use GitHub connector; write only via PR/gate
+  - name: browser-mcp
+    category: browser_automation
+    priority: low_now
+    adoption_status: rejected_now
+    reason: high prompt injection and data exfiltration risk
