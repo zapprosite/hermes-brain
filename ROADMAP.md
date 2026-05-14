@@ -7,13 +7,16 @@
 5. auditar Snapper e Btrfs em PC1 e PC2
 6. abrir risk para `claude-code-router`
 7. consolidar `homelab-context` como context engine
-8. estudar e adaptar Nous Hermes Agent
-9. criar profile template do Nous Hermes Agent
-10. instalar so depois de audit
-11. configurar custom endpoint
-12. smoke local
-13. implementar MCP read-only dentro de `homelab-context`
-14. integrar Qdrant e Mem0 como recall
-15. `pipeline.json` generator
-16. Nexus runner, PREVC e judge
-17. GymDose V1 como app teste
+8. desenhar vault local de secrets no PC1
+9. validar backup sanitizado de tunnel e Terraform
+10. preparar fundacao do Dokploy
+11. estudar e adaptar Nous Hermes Agent
+12. criar profile template do Nous Hermes Agent
+13. instalar Hermes Agent so depois de audit
+14. configurar custom endpoint
+15. smoke local
+16. implementar MCP read-only dentro de `homelab-context`
+17. integrar Qdrant e Mem0 como recall
+18. `pipeline.json` generator
+19. Nexus runner, PREVC e judge
+20. GymDose V1 como app teste

@@ -38,6 +38,16 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - MCP real entra depois via `homelab-context` read-only
 - este repo nao deve reescrever PRD nem arquitetura do `homelab-context`
 
+## Secrets Vault And Dokploy
+
+- secrets vault e o proximo bloco antes da instalacao do Hermes Agent
+- `master.env` local permanece fonte sensivel canonica, fora do Git
+- `master.env.example` e `master.env.schema.md` podem existir apenas de forma sanitizada
+- Dokploy sera o deploy panel oficial futuro
+- Dokploy nao sera instalado agora
+- Dokploy vem depois de vault, tunnel backup, policy de exposicao e snapshot/backup
+- Dokploy sera tratado como experimento isolado e controlado nas fases iniciais
+
 ## Nous Hermes Agent
 
 - Nous Hermes Agent sera o runtime consumidor futuro

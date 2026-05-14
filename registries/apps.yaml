@@ -1,6 +1,8 @@
 apps:
   - name: homelab-context
     role: context_engine
+  - name: dokploy
+    role: official_future_deploy_panel
   - name: nous-hermes-agent
     role: runtime_consumer_planned
   - name: nexus

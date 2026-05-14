@@ -1,6 +1,14 @@
 risks:
   - name: claude-code-router-unauthenticated
     severity: high
+  - name: master-env-cleartext-exposure
+    severity: critical
+  - name: tunnel-credentials-in-git
+    severity: critical
+  - name: terraform-state-leak
+    severity: critical
+  - name: dokploy-installed-before-vault
+    severity: high
   - name: hermes-agent-yolo-approvals
     severity: high
   - name: gateway-exposed
