@@ -8,3 +8,15 @@ repos:
   - name: hermes-brain
     host: local_only
     ref: pending
+  - name: homelab-context
+    host: github
+    ref: zapprosite/homelab-context
+    visibility: private
+    local_path: /srv/apps/homelab-context
+    branch: main
+    current_main_commit: 6fb20c7
+    role: canonical_context_engine
+    status: reconciled_published
+    secrets_allowed: false
+    runtime: false
+    mcp_spike: dry_run_read_only

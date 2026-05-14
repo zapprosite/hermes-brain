@@ -19,13 +19,14 @@
 17. definir contrato minimo de `homelab-context-mcp` v1 read-only
 18. curar shortlist externa MCP 2026 com politica de adocao segura
 19. fechar PR #8 stale/regressivo e recriar catalogo global em branch v2
-20. registrar o spike local `homelab-context-mcp` dry-run
-21. decidir versionamento de `homelab-context` antes de SDK real
+20. registrar o spike local `homelab-context-mcp` dry-run versionado
+21. consolidar `homelab-context` como repo privado reconciliado em `main`
 22. rodar spike futuro `homelab-context-mcp` Python SDK vs FastMCP
-23. avaliar ToolHive para gateway/runtime apenas depois do MCP minimo
-24. implementar MCP read-only dentro de `homelab-context` so depois da ADR
-25. integrar Qdrant e Mem0 como recall
-26. `pipeline.json` generator
-27. Nexus runner, PREVC e judge
-28. gateway/runtime MCP apenas depois de MCP minimo validado
-29. GymDose V1 como app teste
+23. manter MCP real em `stdio` e read-only
+24. avaliar ToolHive para gateway/runtime apenas depois do MCP minimo
+25. implementar MCP read-only dentro de `homelab-context` so depois da ADR
+26. integrar Qdrant e Mem0 como recall
+27. `pipeline.json` generator
+28. Nexus runner, PREVC e judge
+29. gateway/runtime MCP apenas depois de MCP minimo validado
+30. GymDose V1 como app teste

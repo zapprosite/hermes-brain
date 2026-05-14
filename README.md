@@ -24,6 +24,7 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - `PC1-AI-VISION` = state repo sanitizado do PC1
 - `PC2-AI-VISION` = state repo sanitizado do PC2
 - `/srv/apps/homelab-context` = fonte canonica do MCP/Aider-like e context engine
+- `zapprosite/homelab-context` = repo proprio privado, reconciliado e publicado
 
 ## Papel do Hermes Brain
 
@@ -44,6 +45,7 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - PR #8 foi fechado por estar stale e regressivo
 - o catalogo global sera recriado em branch v2 sobre `main`
 - o spike local `homelab-context-mcp` existe em dry-run
+- o spike `homelab-context-mcp` agora esta versionado no repo canonico
 
 ## Secrets Vault And Dokploy
 
@@ -70,6 +72,6 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - a base inicial provavel e o MCP Python SDK oficial
 - o local canonico previsto para implementacao futura continua sendo `/srv/apps/homelab-context/mcp`
 - nao somos conservadores por principio: adotaremos externos bons, mas com sandbox e allowlist
-- PR futuro: spike `homelab-context-mcp` Python SDK vs FastMCP
+- proxima fase: spike MCP `stdio` real controlado via Python SDK vs FastMCP, tracked na issue `#2` de `zapprosite/homelab-context`
 - PR futuro: ToolHive evaluation
-- proximo passo antes de SDK real: decidir versionamento de `homelab-context`
+- `homelab-context` ja esta versionado e reconciliado; o proximo passo e o spike real controlado
