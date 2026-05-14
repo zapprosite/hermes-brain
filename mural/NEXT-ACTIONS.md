@@ -18,7 +18,10 @@
 16. fechar PR #8 stale/regressivo e recriar catalogo global em branch v2
 17. registrar o spike local `homelab-context-mcp` dry-run
 18. decidir versionamento de `homelab-context` antes de SDK real
-19. preparar PR futuro de spike Python SDK vs FastMCP
-20. preparar PR futuro de ToolHive evaluation
-21. so depois implementar MCP read-only em `homelab-context`
-22. gateway/runtime MCP so depois do MCP minimo validado
+19. abrir e usar issue no `homelab-context` para o spike MCP SDK real
+20. comparar MCP Python SDK oficial vs FastMCP
+21. manter MCP em `stdio` e read-only
+22. manter HTTP/gateway fora do escopo
+23. ToolHive so depois do MCP minimo validado
+24. nao instalar MCP externo diretamente em producao
+25. so depois implementar MCP read-only real em `homelab-context`

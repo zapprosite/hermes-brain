@@ -1,6 +1,14 @@
 apps:
   - name: homelab-context
-    role: context_engine
+    role: context_engine_source
+    local_path: /srv/apps/homelab-context
+    repo: zapprosite/homelab-context
+    mcp:
+      status: dry_run_spike
+      transport: none_yet
+      future_transport: stdio
+      http_enabled: false
+      gateway_enabled: false
   - name: dokploy
     role: official_future_deploy_panel
   - name: nous-hermes-agent
