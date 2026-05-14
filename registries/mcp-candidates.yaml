@@ -1,0 +1,31 @@
+mcp_candidates:
+  - name: mcp-python-sdk
+    status: candidate
+    role: primary-base
+  - name: mcp-typescript-sdk
+    status: research-needed
+    role: node-web-sdk
+  - name: fastmcp
+    status: candidate
+    role: productivity-layer
+  - name: reference-servers
+    status: rejected-now
+    role: study-only
+  - name: toolhive
+    status: future
+    role: gateway-runtime-registry
+  - name: mxcp
+    status: research-needed
+    role: enterprise-framework
+  - name: mcp-plexus
+    status: research-needed
+    role: multi-tenant-framework
+  - name: mcpproxy
+    status: research-needed
+    role: proxy-gateway
+  - name: mcp-guardian
+    status: research-needed
+    role: security-proxy
+  - name: universal-mcp
+    status: research-needed
+    role: framework-generator

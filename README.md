@@ -37,6 +37,9 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - Qdrant e Mem0 entram depois como recall semantico, nunca como fonte primaria
 - MCP real entra depois via `homelab-context` read-only
 - este repo nao deve reescrever PRD nem arquitetura do `homelab-context`
+- antes de `mcp-core`, este repo pesquisa candidatos, registra ADR e define contrato minimo
+- `homelab-context-mcp` v1 sera read-only
+- gateway/runtime MCP entram apenas depois da validacao do MCP minimo
 
 ## Secrets Vault And Dokploy
 
@@ -55,3 +58,10 @@ Hermes Brain e a memoria global e mural de contexto do homelab/IA.
 - `homelab-context` continua canonico
 - Hermes Agent usara LiteLLM com `hermes-code`
 - a adaptacao sera por `SOUL.md`, `AGENTS.md`, `MEMORY.md`, config e MCP read-only, nao por fork ou hack do harness inicialmente
+
+## MCP Strategy
+
+- `hermes-brain` documenta candidatos e estrategia, mas nao implementa `mcp-core`
+- nenhuma implementacao de `mcp-core` deve ocorrer sem ADR aprovada
+- a base inicial provavel e o MCP Python SDK oficial
+- o local canonico previsto para implementacao futura continua sendo `/srv/apps/homelab-context/mcp`
